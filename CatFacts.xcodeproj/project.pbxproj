@@ -42,6 +42,8 @@
 		545F7C8E2B34DD9F00C6B539 /* CFBodyLabelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545F7C8D2B34DD9F00C6B539 /* CFBodyLabelTests.swift */; };
 		545F7C902B34E22100C6B539 /* CFImageViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545F7C8F2B34E22100C6B539 /* CFImageViewTests.swift */; };
 		545F7C952B34F3D100C6B539 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 545F7C942B34F3D100C6B539 /* Localizable.xcstrings */; };
+		5472E2A32B7D14A100266155 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5472E2A22B7D14A100266155 /* Coordinator.swift */; };
+		5472E2A52B7D151B00266155 /* MainCooridinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5472E2A42B7D151B00266155 /* MainCooridinator.swift */; };
 		54A5460B2B73AB27003E3BE7 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 54A5460A2B73AB27003E3BE7 /* README.md */; };
 /* End PBXBuildFile section */
 
@@ -103,6 +105,8 @@
 		545F7C8F2B34E22100C6B539 /* CFImageViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CFImageViewTests.swift; sourceTree = "<group>"; };
 		545F7C932B34F38700C6B539 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/LaunchScreen.strings"; sourceTree = "<group>"; };
 		545F7C942B34F3D100C6B539 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		5472E2A22B7D14A100266155 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
+		5472E2A42B7D151B00266155 /* MainCooridinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCooridinator.swift; sourceTree = "<group>"; };
 		54A5460A2B73AB27003E3BE7 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
@@ -154,6 +158,7 @@
 		545F7C172B31FFFE00C6B539 /* CatFacts */ = {
 			isa = PBXGroup;
 			children = (
+				5472E2A12B7D147000266155 /* Coordinator */,
 				545F7C6C2B331ADE00C6B539 /* Extensions */,
 				545F7C7F2B34B98100C6B539 /* NetworkProviders */,
 				545F7C4B2B32028500C6B539 /* Networking */,
@@ -297,6 +302,15 @@
 			path = ViewTests;
 			sourceTree = "<group>";
 		};
+		5472E2A12B7D147000266155 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				5472E2A22B7D14A100266155 /* Coordinator.swift */,
+				5472E2A42B7D151B00266155 /* MainCooridinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -434,6 +448,7 @@
 				545F7C762B34770400C6B539 /* CFButton.swift in Sources */,
 				545F7C4D2B3202D700C6B539 /* NetworkManager.swift in Sources */,
 				545F7C1D2B31FFFE00C6B539 /* CatFactViewController.swift in Sources */,
+				5472E2A52B7D151B00266155 /* MainCooridinator.swift in Sources */,
 				545F7C6B2B32F8D200C6B539 /* CFImageView.swift in Sources */,
 				545F7C672B326FC000C6B539 /* CatFactCell.swift in Sources */,
 				545F7C572B32432E00C6B539 /* APIConfig.swift in Sources */,
@@ -451,6 +466,7 @@
 				545F7C7E2B34B6A700C6B539 /* CatFactDependencyProvider.swift in Sources */,
 				545F7C722B3456F600C6B539 /* UIViewController+Ext.swift in Sources */,
 				545F7C1B2B31FFFE00C6B539 /* SceneDelegate.swift in Sources */,
+				5472E2A32B7D14A100266155 /* Coordinator.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

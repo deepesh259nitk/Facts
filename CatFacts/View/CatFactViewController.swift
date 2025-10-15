@@ -9,6 +9,8 @@ import UIKit
 
 class CatFactViewController: UIViewController, CatFactViewModelOutput {
 
+    weak var coordinator: Coordinator?
+    
     enum Section {
         case main
     }
